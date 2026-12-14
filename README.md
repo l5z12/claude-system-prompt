@@ -3,6 +3,9 @@
 System prompts from Anthropic's Claude products, split into one file per logical block for easy diffing across models and surfaces.
 
 > [!IMPORTANT]
+> Claude sub cancelled due to stupid dario activity, see [this](https://platform.claude.com/docs/en/release-notes/system-prompts/overview) official one instead.
+
+> [!IMPORTANT]
 > Unofficial, community-maintained archive. These prompts were captured and reconstructed from observed Claude sessions; they may be incomplete, paraphrased, out of date, or differ from what Anthropic actually ships, and they vary by model, surface, and over time. Treat them as a reference, not a source of truth. Not affiliated with, endorsed by, or supported by Anthropic. "Claude" and related names are trademarks of their respective owners. Provided "as is", without warranty of any kind, for research and educational purposes.
 
 ## Layout
